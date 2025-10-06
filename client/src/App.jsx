@@ -1,10 +1,11 @@
 import './App.css'
-import Chat from './Pages/chat'
-import Login from './Pages/Login/login'
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
-// import PushNotification from './Pages/pushNotification/pushNotification'
-import RazorpayPayment from './Pages/checkout/checkout'
-import CallPage from './Pages/callPage/callppage'
+// import Chat from './Pages/chat'
+// import Login from './Pages/Login/login'
+// import { BrowserRouter, Route, Routes } from 'react-router-dom'
+// // import PushNotification from './Pages/pushNotification/pushNotification'
+// import RazorpayPayment from './Pages/checkout/checkout'
+// import CallPage from './Pages/callPage/callppage'
+import PayPalButton from './Pages/paypal/PayPal'
 
 function App() {
 
@@ -19,7 +20,8 @@ function App() {
       {/* <PushNotification />  */}
       {/* <RazorpayPayment /> */}
       {/* <PushNotification /> */}
-      <CallPage />
+      {/* <CallPage /> */}
+      <PayPalButton amount="10.00" />
     </>
 
   )
